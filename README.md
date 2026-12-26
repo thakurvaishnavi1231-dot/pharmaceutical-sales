@@ -128,6 +128,7 @@ Through this project, I gained practical experience in:
 ## Conclusion
 
 This project demonstrates how historical pharmaceutical sales data can be analyzed to understand category-wise performance, monthly and yearly sales trends, and potential seasonal demand variations. The analysis provides a foundation for data-driven decision-making in pharmaceutical sales and inventory planning.
+https://roadmap.sh/projects/pharmaceutical-sales-data
 
 ---
 
